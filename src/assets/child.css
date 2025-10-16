@@ -1,0 +1,25 @@
+.abc{
+    color: blue;
+    background-color: aliceblue;
+   display: flex;
+    border-radius: 10px;
+   height: fit-content;
+   justify-content: space-around;
+}
+.data{
+    background-color: aqua;
+    color: black;
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    width: 400px;
+    border-radius: 10px;
+}
+.data imgSrc{
+    border-radius: 10px;;
+}
+.images{
+    border-radius: 15px;
+    height: 300px;
+    width: 300px;
+}
